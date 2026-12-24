@@ -10,6 +10,9 @@
 
 ![Telas previstas por sprint e público](telas-por-sprint.png)
 
+- [Ordem de desenvolvimento dos serviços](../planejamento/ordem-de-desenvolvimento.md)
+- [Contratos HTTP e Kafka com exemplos JSON](../contratos/http-e-kafka.md)
+
 **Primeira entrega verificável.** Subir os cinco serviços, cada um com PostgreSQL próprio, e o Kafka. Importar duas vezes o mesmo cenário sem duplicações e demonstrar a ordem da fila para duas unidades. Conferir o isolamento das bases antes de integrar a confirmação distribuída.
 
 ## 1. Resumo da demanda

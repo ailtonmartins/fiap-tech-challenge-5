@@ -4,6 +4,9 @@
 
 Reaproveitamento de consultas e exames cancelados no SUS. A proposta conecta a fila de espera a ofertas temporárias e permite antecipações sucessivas sem perder a reserva anterior.
 
+- [Ordem de desenvolvimento dos serviços](docs/planejamento/ordem-de-desenvolvimento.md)
+- [Contratos HTTP e Kafka com exemplos JSON](docs/contratos/http-e-kafka.md)
+
 - [Plano geral, decisões, arquitetura e entregas FIAP](docs/planejamento/hackathon-fase-5.md)
 - [Plano de frontend, histórias, contratos e sprints](docs/planejamento/frontend.md)
 - [Mapa das 36 telas e critérios de UX/UI](ui-ux/mapa-de-telas.md)
